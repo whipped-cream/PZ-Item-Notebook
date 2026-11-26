@@ -1,0 +1,17 @@
+{
+    "$schema": "https://raw.githubusercontent.com/escapepz/project-zomboid-studio/refs/heads/42.17.0/pzstudio.schema.json",
+    "workshop": {
+        "title": "Item Notebook",
+        "visibility": "unlisted",
+        "tags": [
+            "Build 42"
+        ]
+    },
+    "mods": {
+        "item_notebook": {
+            "name": "Item Notebook",
+            "description": ""
+        }
+    },
+    "excludes": []
+}
